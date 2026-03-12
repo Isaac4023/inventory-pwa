@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventario PWA</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="css/styles.css">
+    <meta name="theme-color" content="#317EFB">
+</head>
+<body>
+    <header>
+        <h1>Sistema de Inventario</h1>
+    </header>
+
+    <main>
+        <form id="inventory-form">
+            <div class="input-group">
+                <label for="prod-name">Producto:</label>
+                <input type="text" id="prod-name" placeholder="Ej: Laptop HP" required>
+            </div>
+            <div class="input-group">
+                <label for="prod-qty">Cantidad:</label>
+                <input type="number" id="prod-qty" placeholder="0" required>
+            </div>
+            <button type="submit" id="save-btn">Guardar en Inventario</button>
+        </form>
+
+        <section id="inventory-list-container">
+            <h2>Productos Registrados</h2>
+            <ul id="product-list">
+                </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Registro de Inventario | Modo Offline Activo</p>
+    </footer>
+
+    <script src="db.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
