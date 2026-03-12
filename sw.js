@@ -5,8 +5,7 @@ const STATIC_ASSETS = [
     './css/styles.css',
     './app.js',
     './db.js',
-    './manifest.json',
-    './images/icon-192.png'
+    './images/logo_orange_gta_grandtheftauto_icon_134354.png'
 ];
 
 // Install: Pre-cache App Shell
